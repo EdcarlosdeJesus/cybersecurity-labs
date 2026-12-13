@@ -50,9 +50,6 @@ The goal was to develop practical knowledge through hands-on security laboratori
    - Description: Practical security exercise involving network manipulation and data extraction using Metasploit in a controlled laboratory environment.
    - [➡️ View Project](https://github.com/EdcarlosdeJesus/Manipulando-a-rede/blob/main/README.md)
   
-
-
----
  
  ##  ⚙️ Technologies Used
 
@@ -62,7 +59,7 @@ The goal was to develop practical knowledge through hands-on security laboratori
 - **Metasploit** :skull_and_crossbones:
 - **Wireshark**  :shark:
  
-🎯 Learning Objectives
+ ## 🎯 Learning Objectives
 
 These laboratories helped develop practical knowledge in:
 
