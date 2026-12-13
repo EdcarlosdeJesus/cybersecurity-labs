@@ -1,56 +1,60 @@
-#🌐 Projetos-Dio.me
+#🛡️ Cybersecurity Labs
 
+👋 Welcome to my cybersecurity portfolio.
 
-👋 Bem-vindo ao meu portfólio de projetos dedicados a **Projetos-Dio.me**! Este repositório reúne uma série de laboratórios, projetos práticos e estudos de caso que demonstram meu aprendizado e habilidades nesta área fascinante. Aqui, você encontrará conteúdos que vão desde a **resolução de problemas** até a **configuranção de labs**.
+This repository contains hands-on labs, practical projects and security exercises developed during my Santander 2024 Cybersecurity Bootcamp on DIO.
 
-## 📚 Índice
+The projects cover different areas of cybersecurity, including network security, phishing simulations, protocol security and security testing.
 
-- [Introdução](#introdução)
-- [Projetos](#projetos)
-  - [Laboratórios de Cursos](#laboratórios-de-cursos)
-  - [Tecnologias Utilizadas](#tecnologias-utilizadas)
-- [Como Contribuir](#como-contribuir)
-- [Licença](#licença)
+## 📚 Table of Contents
+This repository includes practical exercises covering:
 
-##  Introdução🛠️
+- [Introduction](#introdução)
+- [Projects](#projetos)
+  - [Course Labs](#laboratórios-de-cursos)
+  - [Technologies Used](#tecnologias-utilizadas)
+- [License](#licença)
 
-:wink: Projetos realizado pelo bootcamp #santander2024 na plataforma dio.me, esses projetos mostram de forma prática o meu conhecimento e aprendizado.
+##  🛠️ Introduction
 
-## Projetos
+:wink: These projects were developed as part of my cybersecurity training through the Santander 2024 Bootcamp on DIO.
+The goal was to develop practical knowledge through hands-on security laboratories and controlled environments.
 
-###  Laboratórios de Cursos💻
+## 🚀 Projects
 
- Aqui estão alguns laboratórios realizados durante meu Bootcamp:
+### 💻 Course Labs
 
-1. **Laboratório Phishing** 🚀
-   - Descrição: Realização de uma página do instagram para phishing.
-   - [Ver Projeto](https://github.com/EdcarlosdeJesus/cibersecurity-desafio-phishing)
+ Below are the practical laboratories developed during the bootcamp:
 
-2. **Laboratório Explorando falhas no FTP** 💻
-   - Descrição: Explorando falhas no FTP.
-   - [Ver Projeto](https://github.com/EdcarlosdeJesus/Explorando-falhas-no-FTP)
+1. **🔐 Phishing Lab**  
+   - Description: Creation and analysis of a simulated Instagram phishing page in a controlled laboratory environment.
+   - [➡️ View Project](https://github.com/EdcarlosdeJesus/cibersecurity-desafio-phishing)
 
-3. **Laboratório Ataques DoS no Windows RDP** 🪟
-   - Descrição:  Ataques DoS no Windows RDP.
-   - [Ver Projeto](https://github.com/EdcarlosdeJesus/Ataques-DoS-no-Windows-RDP)
+2. **🌐 Exploring FTP Vulnerabilities**  
+   - Description: Hands-on exploration of security vulnerabilities associated with FTP services.
+   - [➡️ View Project](https://github.com/EdcarlosdeJesus/Explorando-falhas-no-FTP)
+
+3. **🪟 Windows RDP DoS Attack Lab**  
+   - Description: Hands-on exploration of security weaknesses associated with SSH services.
+   - [➡️ View Project](https://github.com/EdcarlosdeJesus/Ataques-DoS-no-Windows-RDP)
   
-4. **Laboratório Explorando falhas no SSH** 👾
-   - Descrição: Explorando falhas no SSH.
-   - [Ver Projeto](https://github.com/EdcarlosdeJesus/Laborat-rio-Explorando-falhas-no-SSH/blob/main/README.md )
+4. **🔑 Exploring SSH Vulnerabilities** 
+   - Description: Hands-on exploration of security weaknesses associated with SSH services.
+   - [➡️ View Project](https://github.com/EdcarlosdeJesus/Laborat-rio-Explorando-falhas-no-SSH/blob/main/README.md )
   
-5. **Laboratório Capturando dados da rede** :globe_with_meridians:
-   - Descrição: Capturando dados da rede
-   - [Ver Projeto](https://github.com/EdcarlosdeJesus/Escalonamento-de-privil-gios-no-Windows/blob/main/README.md )
+5. **🦈 Network Traffic Capture Lab** :globe_with_meridians:
+   - Description: Practical network traffic capture and analysis using security tools in a controlled environment.
+   - [➡️ View Project](https://github.com/EdcarlosdeJesus/Escalonamento-de-privil-gios-no-Windows/blob/main/README.md )
   
-6. **Laboratório Manipulando a rede** :game_die:
-   - Descrição: Extração de dados com Metasploit
-   - [Ver Projeto](https://github.com/EdcarlosdeJesus/Manipulando-a-rede/blob/main/README.md)
+6. **☠️ Network Manipulation Lab** :game_die:
+   - Description: Practical security exercise involving network manipulation and data extraction using Metasploit in a controlled laboratory environment.
+   - [➡️ View Project](https://github.com/EdcarlosdeJesus/Manipulando-a-rede/blob/main/README.md)
   
 
 
 ---
  
- ##  Tecnologias utilizadas⚙️
+ ##  ⚙️ Technologies Used
 
 - **Vms** 🖥️
 - **Windows xp / 7** :window:
@@ -58,14 +62,21 @@
 - **Metasploit** :skull_and_crossbones:
 - **Wireshark**  :shark:
  
+🎯 Learning Objectives
 
-##  Como Contribuir🤝
+These laboratories helped develop practical knowledge in:
 
-Se você deseja contribuir para este repositório ou tem sugestões, sinta-se à vontade para abrir uma issue ou enviar um pull request. Estou sempre aberto a melhorias e novas ideias!
+- Network security
+- Vulnerability analysis
+- Security testing
+- Network traffic analysis
+- Attack techniques
+- Security tools
+- Controlled security laboratories
 
-##  Licença📜
 
-Este projeto está licenciado sob a **Licença MIT**. 
+## 📜 License
 
+This project is licensed under the MIT License.
 
-🙏Agradeço por visitar meu portfólio! Espero que você encontre os projetos úteis e inspiradores. 🌟
+Thank you for visiting my cybersecurity portfolio.
