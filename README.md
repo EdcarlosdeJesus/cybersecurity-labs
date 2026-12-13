@@ -9,7 +9,7 @@ The projects cover different areas of cybersecurity, including network security,
 ## 📚 Table of Contents
 This repository includes practical exercises covering:
 
-- [Introduction](##Introduction)
+- [Introduction](#Introduction)
 - [Projects](#projetos)
   - [Course Labs](#laboratórios-de-cursos)
   - [Technologies Used](#tecnologias-utilizadas)
