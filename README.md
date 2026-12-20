@@ -34,7 +34,7 @@ The goal was to develop practical knowledge through hands-on security laboratori
    - Description: Hands-on exploration of security vulnerabilities associated with FTP services.
    - [➡️ View Project](https://github.com/EdcarlosdeJesus/Explorando-falhas-no-FTP)
 
-3. **🪟 Windows RDP DoS Attack Lab**  
+3. **🎯 Windows RDP DoS Attack Lab**  
    - Description: Hands-on exploration of security weaknesses associated with SSH services.
    - [➡️ View Project](https://github.com/EdcarlosdeJesus/Ataques-DoS-no-Windows-RDP)
   
